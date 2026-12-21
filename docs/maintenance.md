@@ -10,3 +10,14 @@ The GitHub repository formerly named sickn33/antigravity-awesome-skills moved to
 4. Run both lock verification and npm run verify. Compare budgets and review the exact final commit. Keep the existing automation branch intact during review and delete it through the normal approved branch lifecycle after merge.
 
 The publisher sends hashes and paths to a single review branch and stops if the branch already exists. The read-only scan job has no publication token. The publish job requires GitHub Actions PR creation permission. Host-level branch protection depends on the account plan. No workflow approves or merges PRs. Manually check the final head if the platform does not enforce required checks.
+
+## Vercel reference review
+
+[18e8440](https://github.com/vercel-labs/agent-skills/commit/18e8440f8e9eebe072fe1617bf19af957e942a97) changed the compiled document link from AGENTS.md to REFERENCE.md in both tracked files. The license-bearing README digest stayed unchanged.
+
+| Path | Decision |
+| --- | --- |
+| skills/composition-patterns/SKILL.md | Retain local implementation and advance reference pin |
+| skills/react-best-practices/SKILL.md | Retain local implementation and advance reference pin |
+
+The initial public qualification replayed this published change from its actual parent. The workflow proposed two paths and the pending gate rejected the unresolved report. No upstream code or instructions were imported.

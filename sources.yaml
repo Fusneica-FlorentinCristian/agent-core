@@ -411,7 +411,7 @@ sources:
   - id: vercel-labs
     repository: vercel-labs/agent-skills
     ref: main
-    revision: 5a37a6329fbad3666c3207392a6a7c0110e92efb
+    revision: 18e8440f8e9eebe072fe1617bf19af957e942a97
     license:
       spdx: MIT
       path: README.md
