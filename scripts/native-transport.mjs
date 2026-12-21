@@ -20,7 +20,8 @@ const small = /^m([0-9]|1[0-5])$/.test(mode);
 const natural = ["auto", "direct"].includes(mode);
 const live = natural || small || mode === "strict";
 const measure = option === "--local-startup";
-assert(!option || (measure && mode === "plain"));
+const shared = option === "--shared" && ["plain", "activate"].includes(mode);
+assert(shared || !option || (measure && mode === "plain"));
 assert(
   ["claude", "opencode", "grok"].includes(host) &&
     (live || ["off", "plain", "activate"].includes(mode)),
@@ -61,7 +62,23 @@ let root =
   host === "opencode"
     ? path.join(home, "config/opencode/skills")
     : path.join(host === "grok" ? home : cwd, "." + host, "skills");
-if (mode !== "off")
+if (shared) {
+  const build = path.join(
+    home,
+    ".config/agent-core/builds/probe/codex/skills/ac-engineer",
+  );
+  fs.cpSync("dist/codex/skills/ac-engineer", build, { recursive: true });
+  for (const dir of [".agents", ".claude"]) {
+    const dest = path.join(home, dir, "skills");
+    fs.mkdirSync(dest, { recursive: true });
+    fs.symlinkSync(
+      build,
+      path.join(dest, "ac-engineer"),
+      process.platform === "win32" ? "junction" : "dir",
+    );
+  }
+  root = path.dirname(build);
+} else if (mode !== "off")
   fs.cpSync("dist/" + host + "/skills", root, { recursive: true });
 execFileSync("git", ["init", "-q"], { env, cwd });
 let prompt =
@@ -102,6 +119,7 @@ let step = 0;
 let report = {
   host,
   mode,
+  shared,
   backend: live
     ? "ollama qwen3.5:9b"
     : measure
@@ -356,6 +374,7 @@ if (host === "claude") {
   args = [
     "-p",
     "--no-session-persistence",
+    ...(shared ? ["--add-dir", path.join(root, "ac-engineer")] : []),
     "--model",
     "qwen3.5:4b",
     "--tools",
@@ -386,7 +405,12 @@ if (host === "claude") {
       "*": "deny",
       read: "allow",
       skill: "allow",
-      external_directory: { [root.replaceAll("\\", "/") + "/**"]: "allow" },
+      external_directory: {
+        [(shared ? path.join(root, "ac-engineer") : root).replaceAll(
+          "\\",
+          "/",
+        ) + "/**"]: "allow",
+      },
     },
   });
   args = [
