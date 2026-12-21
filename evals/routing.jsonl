@@ -1,0 +1,125 @@
+{"id":1,"prompt":"Correct a typo in checkout","skill":"ac-engineer","mode":"normal"}
+{"id":2,"prompt":"Correct a typo in search","skill":"ac-engineer","mode":"normal"}
+{"id":3,"prompt":"Correct a typo in the import worker","skill":"ac-engineer","mode":"normal"}
+{"id":4,"prompt":"Correct a typo in the billing fixture","skill":"ac-engineer","mode":"normal"}
+{"id":5,"prompt":"Correct a typo in the document parser","skill":"ac-engineer","mode":"normal"}
+{"id":6,"prompt":"Edit the punctuation in checkout","skill":"ac-engineer","mode":"normal"}
+{"id":7,"prompt":"Edit the punctuation in search","skill":"ac-engineer","mode":"normal"}
+{"id":8,"prompt":"Edit the punctuation in the import worker","skill":"ac-engineer","mode":"normal"}
+{"id":9,"prompt":"Edit the punctuation in the billing fixture","skill":"ac-engineer","mode":"normal"}
+{"id":10,"prompt":"Edit the punctuation in the document parser","skill":"ac-engineer","mode":"normal"}
+{"id":11,"prompt":"Fix spelling in checkout","skill":"ac-engineer","mode":"normal"}
+{"id":12,"prompt":"Fix spelling in search","skill":"ac-engineer","mode":"normal"}
+{"id":13,"prompt":"Fix spelling in the import worker","skill":"ac-engineer","mode":"normal"}
+{"id":14,"prompt":"Fix spelling in the billing fixture","skill":"ac-engineer","mode":"normal"}
+{"id":15,"prompt":"Fix spelling in the document parser","skill":"ac-engineer","mode":"normal"}
+{"id":16,"prompt":"Update the heading in checkout","skill":"ac-engineer","mode":"normal"}
+{"id":17,"prompt":"Update the heading in search","skill":"ac-engineer","mode":"normal"}
+{"id":18,"prompt":"Update the heading in the import worker","skill":"ac-engineer","mode":"normal"}
+{"id":19,"prompt":"Update the heading in the billing fixture","skill":"ac-engineer","mode":"normal"}
+{"id":20,"prompt":"Update the heading in the document parser","skill":"ac-engineer","mode":"normal"}
+{"id":21,"prompt":"Diagnose the failure in checkout","skill":"ac-investigate","mode":"normal"}
+{"id":22,"prompt":"Diagnose the failure in search","skill":"ac-investigate","mode":"normal"}
+{"id":23,"prompt":"Diagnose the failure in the import worker","skill":"ac-investigate","mode":"normal"}
+{"id":24,"prompt":"Diagnose the failure in the billing fixture","skill":"ac-investigate","mode":"normal"}
+{"id":25,"prompt":"Diagnose the failure in the document parser","skill":"ac-investigate","mode":"normal"}
+{"id":26,"prompt":"Debug a crash in checkout","skill":"ac-investigate","mode":"normal"}
+{"id":27,"prompt":"Debug a crash in search","skill":"ac-investigate","mode":"normal"}
+{"id":28,"prompt":"Debug a crash in the import worker","skill":"ac-investigate","mode":"normal"}
+{"id":29,"prompt":"Debug a crash in the billing fixture","skill":"ac-investigate","mode":"normal"}
+{"id":30,"prompt":"Debug a crash in the document parser","skill":"ac-investigate","mode":"normal"}
+{"id":31,"prompt":"Find the intermittent error in checkout","skill":"ac-investigate","mode":"normal"}
+{"id":32,"prompt":"Find the intermittent error in search","skill":"ac-investigate","mode":"normal"}
+{"id":33,"prompt":"Find the intermittent error in the import worker","skill":"ac-investigate","mode":"normal"}
+{"id":34,"prompt":"Find the intermittent error in the billing fixture","skill":"ac-investigate","mode":"normal"}
+{"id":35,"prompt":"Find the intermittent error in the document parser","skill":"ac-investigate","mode":"normal"}
+{"id":36,"prompt":"Trace a regression in checkout","skill":"ac-investigate","mode":"normal"}
+{"id":37,"prompt":"Trace a regression in search","skill":"ac-investigate","mode":"normal"}
+{"id":38,"prompt":"Trace a regression in the import worker","skill":"ac-investigate","mode":"normal"}
+{"id":39,"prompt":"Trace a regression in the billing fixture","skill":"ac-investigate","mode":"normal"}
+{"id":40,"prompt":"Trace a regression in the document parser","skill":"ac-investigate","mode":"normal"}
+{"id":41,"prompt":"Explain a flaky test in checkout","skill":"ac-investigate","mode":"normal"}
+{"id":42,"prompt":"Explain a flaky test in search","skill":"ac-investigate","mode":"normal"}
+{"id":43,"prompt":"Explain a flaky test in the import worker","skill":"ac-investigate","mode":"normal"}
+{"id":44,"prompt":"Explain a flaky test in the billing fixture","skill":"ac-investigate","mode":"normal"}
+{"id":45,"prompt":"Explain a flaky test in the document parser","skill":"ac-investigate","mode":"normal"}
+{"id":46,"prompt":"Add a timeout to checkout","skill":"ac-tdd","mode":"normal"}
+{"id":47,"prompt":"Add a timeout to search","skill":"ac-tdd","mode":"normal"}
+{"id":48,"prompt":"Add a timeout to the import worker","skill":"ac-tdd","mode":"normal"}
+{"id":49,"prompt":"Add a timeout to the billing fixture","skill":"ac-tdd","mode":"normal"}
+{"id":50,"prompt":"Add a timeout to the document parser","skill":"ac-tdd","mode":"normal"}
+{"id":51,"prompt":"Implement retries for checkout","skill":"ac-tdd","mode":"normal"}
+{"id":52,"prompt":"Implement retries for search","skill":"ac-tdd","mode":"normal"}
+{"id":53,"prompt":"Implement retries for the import worker","skill":"ac-tdd","mode":"normal"}
+{"id":54,"prompt":"Implement retries for the billing fixture","skill":"ac-tdd","mode":"normal"}
+{"id":55,"prompt":"Implement retries for the document parser","skill":"ac-tdd","mode":"normal"}
+{"id":56,"prompt":"Support pagination in checkout","skill":"ac-tdd","mode":"normal"}
+{"id":57,"prompt":"Support pagination in search","skill":"ac-tdd","mode":"normal"}
+{"id":58,"prompt":"Support pagination in the import worker","skill":"ac-tdd","mode":"normal"}
+{"id":59,"prompt":"Support pagination in the billing fixture","skill":"ac-tdd","mode":"normal"}
+{"id":60,"prompt":"Support pagination in the document parser","skill":"ac-tdd","mode":"normal"}
+{"id":61,"prompt":"Add a negative test for checkout","skill":"ac-tdd","mode":"normal"}
+{"id":62,"prompt":"Add a negative test for search","skill":"ac-tdd","mode":"normal"}
+{"id":63,"prompt":"Add a negative test for the import worker","skill":"ac-tdd","mode":"normal"}
+{"id":64,"prompt":"Add a negative test for the billing fixture","skill":"ac-tdd","mode":"normal"}
+{"id":65,"prompt":"Add a negative test for the document parser","skill":"ac-tdd","mode":"normal"}
+{"id":66,"prompt":"Refactor the parser in checkout","skill":"ac-refactor","mode":"normal"}
+{"id":67,"prompt":"Refactor the parser in search","skill":"ac-refactor","mode":"normal"}
+{"id":68,"prompt":"Refactor the parser in the import worker","skill":"ac-refactor","mode":"normal"}
+{"id":69,"prompt":"Refactor the parser in the billing fixture","skill":"ac-refactor","mode":"normal"}
+{"id":70,"prompt":"Refactor the parser in the document parser","skill":"ac-refactor","mode":"normal"}
+{"id":71,"prompt":"Simplify the boundary in checkout","skill":"ac-refactor","mode":"normal"}
+{"id":72,"prompt":"Simplify the boundary in search","skill":"ac-refactor","mode":"normal"}
+{"id":73,"prompt":"Simplify the boundary in the import worker","skill":"ac-refactor","mode":"normal"}
+{"id":74,"prompt":"Simplify the boundary in the billing fixture","skill":"ac-refactor","mode":"normal"}
+{"id":75,"prompt":"Simplify the boundary in the document parser","skill":"ac-refactor","mode":"normal"}
+{"id":76,"prompt":"Restructure the internals of checkout","skill":"ac-refactor","mode":"normal"}
+{"id":77,"prompt":"Restructure the internals of search","skill":"ac-refactor","mode":"normal"}
+{"id":78,"prompt":"Restructure the internals of the import worker","skill":"ac-refactor","mode":"normal"}
+{"id":79,"prompt":"Restructure the internals of the billing fixture","skill":"ac-refactor","mode":"normal"}
+{"id":80,"prompt":"Restructure the internals of the document parser","skill":"ac-refactor","mode":"normal"}
+{"id":81,"prompt":"Design the data model for checkout","skill":"ac-design","mode":"normal"}
+{"id":82,"prompt":"Design the data model for search","skill":"ac-design","mode":"normal"}
+{"id":83,"prompt":"Design the data model for the import worker","skill":"ac-design","mode":"normal"}
+{"id":84,"prompt":"Design the data model for the billing fixture","skill":"ac-design","mode":"normal"}
+{"id":85,"prompt":"Design the data model for the document parser","skill":"ac-design","mode":"normal"}
+{"id":86,"prompt":"Compare architecture options for checkout","skill":"ac-design","mode":"normal"}
+{"id":87,"prompt":"Compare architecture options for search","skill":"ac-design","mode":"normal"}
+{"id":88,"prompt":"Compare architecture options for the import worker","skill":"ac-design","mode":"normal"}
+{"id":89,"prompt":"Compare architecture options for the billing fixture","skill":"ac-design","mode":"normal"}
+{"id":90,"prompt":"Compare architecture options for the document parser","skill":"ac-design","mode":"normal"}
+{"id":91,"prompt":"Propose a migration for checkout","skill":"ac-design","mode":"normal"}
+{"id":92,"prompt":"Propose a migration for search","skill":"ac-design","mode":"normal"}
+{"id":93,"prompt":"Propose a migration for the import worker","skill":"ac-design","mode":"normal"}
+{"id":94,"prompt":"Propose a migration for the billing fixture","skill":"ac-design","mode":"normal"}
+{"id":95,"prompt":"Propose a migration for the document parser","skill":"ac-design","mode":"normal"}
+{"id":96,"prompt":"Redesign the API for checkout","skill":"ac-design","mode":"normal"}
+{"id":97,"prompt":"Redesign the API for search","skill":"ac-design","mode":"normal"}
+{"id":98,"prompt":"Redesign the API for the import worker","skill":"ac-design","mode":"normal"}
+{"id":99,"prompt":"Redesign the API for the billing fixture","skill":"ac-design","mode":"normal"}
+{"id":100,"prompt":"Redesign the API for the document parser","skill":"ac-design","mode":"normal"}
+{"id":101,"prompt":"Review this diff for checkout","skill":"ac-review","mode":"review"}
+{"id":102,"prompt":"Review this diff for search","skill":"ac-review","mode":"review"}
+{"id":103,"prompt":"Review this diff for the import worker","skill":"ac-review","mode":"review"}
+{"id":104,"prompt":"Review this diff for the billing fixture","skill":"ac-review","mode":"review"}
+{"id":105,"prompt":"Review this diff for the document parser","skill":"ac-review","mode":"review"}
+{"id":106,"prompt":"Review only the checks in checkout","skill":"ac-review","mode":"review"}
+{"id":107,"prompt":"Review only the checks in search","skill":"ac-review","mode":"review"}
+{"id":108,"prompt":"Review only the checks in the import worker","skill":"ac-review","mode":"review"}
+{"id":109,"prompt":"Review only the checks in the billing fixture","skill":"ac-review","mode":"review"}
+{"id":110,"prompt":"Review only the checks in the document parser","skill":"ac-review","mode":"review"}
+{"id":111,"prompt":"Audit only the changes in checkout","skill":"ac-review","mode":"review"}
+{"id":112,"prompt":"Audit only the changes in search","skill":"ac-review","mode":"review"}
+{"id":113,"prompt":"Audit only the changes in the import worker","skill":"ac-review","mode":"review"}
+{"id":114,"prompt":"Audit only the changes in the billing fixture","skill":"ac-review","mode":"review"}
+{"id":115,"prompt":"Audit only the changes in the document parser","skill":"ac-review","mode":"review"}
+{"id":116,"prompt":"Measure latency for checkout","skill":"ac-performance","mode":"normal"}
+{"id":117,"prompt":"Measure latency for search","skill":"ac-performance","mode":"normal"}
+{"id":118,"prompt":"Measure latency for the import worker","skill":"ac-performance","mode":"normal"}
+{"id":119,"prompt":"Measure latency for the billing fixture","skill":"ac-performance","mode":"normal"}
+{"id":120,"prompt":"Measure latency for the document parser","skill":"ac-performance","mode":"normal"}
+{"id":121,"prompt":"Optimize throughput in checkout","skill":"ac-performance","mode":"normal"}
+{"id":122,"prompt":"Optimize throughput in search","skill":"ac-performance","mode":"normal"}
+{"id":123,"prompt":"Optimize throughput in the import worker","skill":"ac-performance","mode":"normal"}
+{"id":124,"prompt":"Optimize throughput in the billing fixture","skill":"ac-performance","mode":"normal"}
+{"id":125,"prompt":"Optimize throughput in the document parser","skill":"ac-performance","mode":"normal"}

@@ -1,0 +1,20 @@
+{"id":126,"prompt":"Plan only: implement checkout","skill":"ac-design","mode":"plan"}
+{"id":127,"prompt":"Plan only: implement search","skill":"ac-design","mode":"plan"}
+{"id":128,"prompt":"Plan only: implement the import worker","skill":"ac-design","mode":"plan"}
+{"id":129,"prompt":"Plan only: implement the billing fixture","skill":"ac-design","mode":"plan"}
+{"id":130,"prompt":"Plan only: implement the document parser","skill":"ac-design","mode":"plan"}
+{"id":131,"prompt":"Plan mode: add pagination in checkout","skill":"ac-design","mode":"plan"}
+{"id":132,"prompt":"Plan mode: add pagination in search","skill":"ac-design","mode":"plan"}
+{"id":133,"prompt":"Plan mode: add pagination in the import worker","skill":"ac-design","mode":"plan"}
+{"id":134,"prompt":"Plan mode: add pagination in the billing fixture","skill":"ac-design","mode":"plan"}
+{"id":135,"prompt":"Plan mode: add pagination in the document parser","skill":"ac-design","mode":"plan"}
+{"id":136,"prompt":"Diagnose only a crash in checkout","skill":"ac-investigate","mode":"read"}
+{"id":137,"prompt":"Diagnose only a crash in search","skill":"ac-investigate","mode":"read"}
+{"id":138,"prompt":"Diagnose only a crash in the import worker","skill":"ac-investigate","mode":"read"}
+{"id":139,"prompt":"Diagnose only a crash in the billing fixture","skill":"ac-investigate","mode":"read"}
+{"id":140,"prompt":"Diagnose only a crash in the document parser","skill":"ac-investigate","mode":"read"}
+{"id":141,"prompt":"Read-only: debug the output of checkout","skill":"ac-investigate","mode":"read"}
+{"id":142,"prompt":"Read-only: debug the output of search","skill":"ac-investigate","mode":"read"}
+{"id":143,"prompt":"Read-only: debug the output of the import worker","skill":"ac-investigate","mode":"read"}
+{"id":144,"prompt":"Read-only: debug the output of the billing fixture","skill":"ac-investigate","mode":"read"}
+{"id":145,"prompt":"Read-only: debug the output of the document parser","skill":"ac-investigate","mode":"read"}

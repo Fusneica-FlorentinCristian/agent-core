@@ -1,0 +1,50 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "codex",
+    "claude",
+    "cursor",
+    "grok",
+    "opencode",
+    "antigravity"
+  ],
+  "properties": {
+    "codex": {
+      "const": [
+        ".agents",
+        null
+      ]
+    },
+    "claude": {
+      "const": [
+        ".claude",
+        ".claude-plugin/plugin.json"
+      ]
+    },
+    "cursor": {
+      "const": [
+        ".cursor",
+        ".cursor-plugin/plugin.json"
+      ]
+    },
+    "grok": {
+      "const": [
+        ".grok",
+        "plugin.json"
+      ]
+    },
+    "opencode": {
+      "const": [
+        ".config/opencode",
+        null
+      ]
+    },
+    "antigravity": {
+      "const": [
+        ".gemini/config",
+        "plugin.json"
+      ]
+    }
+  }
+}

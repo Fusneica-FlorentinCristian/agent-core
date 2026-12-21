@@ -1,0 +1,112 @@
+[
+  [
+    "`investigation`",
+    "Keep",
+    "`investigate`"
+  ],
+  [
+    "`bug-fix`",
+    "Merge",
+    "`investigate` → `tdd` → `verify`"
+  ],
+  [
+    "`perf-issue`",
+    "Keep",
+    "`performance`"
+  ],
+  [
+    "`hillclimb`",
+    "Merge",
+    "Bounded experiments inside `performance`"
+  ],
+  [
+    "`runtime-forensics`",
+    "Keep",
+    "On-demand reference under `investigate`"
+  ],
+  [
+    "`trace-forensics`",
+    "Keep",
+    "On-demand reference under `investigate`"
+  ],
+  [
+    "`feature`",
+    "Merge",
+    "`engineer` → `tdd`"
+  ],
+  [
+    "`refactoring`",
+    "Keep",
+    "`refactor`"
+  ],
+  [
+    "`prototype`",
+    "Merge",
+    "`design` when an experiment resolves uncertainty"
+  ],
+  [
+    "`visual-parity`",
+    "Merge",
+    "Visual acceptance criteria in `verify`"
+  ],
+  [
+    "`authoring-a-skill`",
+    "Keep",
+    "`maintain-skills`"
+  ],
+  [
+    "`eval`",
+    "Keep",
+    "Evaluation workflow within `maintain-skills`"
+  ],
+  [
+    "`babysit`",
+    "Merge",
+    "Bounded PR monitoring within `finish`"
+  ],
+  [
+    "`shipping`",
+    "Merge",
+    "Authorized delivery within `finish`"
+  ],
+  [
+    "`autonomous-run`",
+    "Drop",
+    "Avoid generic, unrestricted execution authority"
+  ],
+  [
+    "`autopilot-full`",
+    "Drop",
+    "Project-specific permissions and cost controls govern automation"
+  ],
+  [
+    "`autopilot-stack`",
+    "Merge",
+    "Dependency-aware sequencing in `decompose`"
+  ],
+  [
+    "`session-pickup`",
+    "Merge",
+    "Evidence and state reconstruction in `engineer`"
+  ],
+  [
+    "`pause-safely`",
+    "Merge",
+    "Durable handoff in `finish`"
+  ],
+  [
+    "`multi-phase-plan`",
+    "Keep",
+    "`decompose`"
+  ],
+  [
+    "`worktree-cleanup`",
+    "Merge",
+    "Ownership-aware cleanup in `worktree`"
+  ],
+  [
+    "`opening-a-pr`",
+    "Merge",
+    "`finish`, subject to authorization"
+  ]
+]

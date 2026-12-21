@@ -1,0 +1,4 @@
+License declaration from vercel-labs/agent-skills README.md
+## License
+
+MIT

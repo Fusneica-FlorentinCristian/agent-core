@@ -1,0 +1,36 @@
+{
+  "router": [
+    149,
+    1200
+  ],
+  "skill": [
+    160,
+    1500
+  ],
+  "reference": [
+    220,
+    2200
+  ],
+  "limits": {
+    "engineer": 900,
+    "investigate": 1400,
+    "design": 1500,
+    "decompose": 1200,
+    "tdd": 1200,
+    "refactor": 1200,
+    "verify": 1200,
+    "review": 1400,
+    "worktree": 900,
+    "performance": 1300,
+    "finish": 1000,
+    "maintain-skills": 1300
+  },
+  "description": 45,
+  "metadata": 750,
+  "total": 14500,
+  "maxSkills": 12,
+  "maxRefs": 4,
+  "ordinary": 4000,
+  "complex": 7000,
+  "maxActive": 3
+}

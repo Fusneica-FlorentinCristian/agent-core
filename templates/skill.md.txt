@@ -1,0 +1,9 @@
+---
+name: ac-example
+description: Exercise the portable workflow contract on a synthetic request.
+metadata:
+  category: engineering
+  version: "1.0.0"
+---
+# Example
+Describe the observable outcome, minimal steps and evidence required to stop.

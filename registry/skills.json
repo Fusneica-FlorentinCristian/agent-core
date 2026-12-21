@@ -1,0 +1,50 @@
+[
+  {
+    "name": "ac-decompose",
+    "description": "Split a PRD, roadmap or large specification into independently verifiable deliverables."
+  },
+  {
+    "name": "ac-design",
+    "description": "Resolve architecture, API contracts, migrations or consequential ambiguity before committing to a design."
+  },
+  {
+    "name": "ac-engineer",
+    "description": "Select the smallest engineering workflow for a coding request or resume a suspended task."
+  },
+  {
+    "name": "ac-finish",
+    "description": "Prepare a verified branch, release handoff or safe pause with restart instructions."
+  },
+  {
+    "name": "ac-investigate",
+    "description": "Diagnose failures, flaky tests or unexpected behavior using reproducible evidence."
+  },
+  {
+    "name": "ac-maintain-skills",
+    "description": "Create, evaluate or consolidate a reusable workflow when a recurring task exposes a gap."
+  },
+  {
+    "name": "ac-performance",
+    "description": "Measure latency, throughput, memory or CPU and improve a named metric."
+  },
+  {
+    "name": "ac-refactor",
+    "description": "Change structure while preserving existing behavior and compatibility."
+  },
+  {
+    "name": "ac-review",
+    "description": "Review a diff against acceptance criteria and engineering quality independently."
+  },
+  {
+    "name": "ac-tdd",
+    "description": "Implement new behavior or a regression fix in observable vertical slices."
+  },
+  {
+    "name": "ac-verify",
+    "description": "Establish fresh evidence for a correctness, completion or release-readiness claim."
+  },
+  {
+    "name": "ac-worktree",
+    "description": "Isolate concurrent development and protect existing edits during setup or cleanup."
+  }
+]

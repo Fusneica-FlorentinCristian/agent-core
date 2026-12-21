@@ -1,0 +1,80 @@
+name: Weekly upstream review
+on:
+  schedule:
+    - cron: '17 4 * * 1'
+  workflow_dispatch:
+    inputs:
+      source:
+        description: Approved source or all
+        type: string
+        default: all
+      dry_run:
+        type: boolean
+        default: true
+permissions:
+  contents: read
+concurrency:
+  group: upstream-review
+  cancel-in-progress: false
+jobs:
+  scan:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    outputs:
+      changes: ${{ steps.proposal.outputs.changes }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce
+        with:
+          node-version: 24
+          package-manager-cache: false
+      - run: npm ci --ignore-scripts
+      - run: npm run verify
+      - id: proposal
+        env:
+          SOURCE_ID: ${{ inputs.source || 'all' }}
+        run: |
+          node scripts/sync-upstream.mjs --source "$SOURCE_ID" --prepare-pr
+          if test -f .tmp/proposal/changes.json; then echo 'changes=yes' >> "$GITHUB_OUTPUT"; fi
+      - if: steps.proposal.outputs.changes == 'yes'
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+        with:
+          name: proposal
+          path: .tmp/proposal/changes.json
+  publish:
+    needs: scan
+    if: needs.scan.outputs.changes == 'yes' && !inputs.dry_run
+    permissions:
+      contents: write
+      pull-requests: write
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333
+        with:
+          name: proposal
+          path: proposal
+      - name: Publish only the hash report
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          branch=automation/upstream-curation
+          current=$(gh api "repos/$GITHUB_REPOSITORY/commits/main" --jq .sha)
+          test "$current" = "$GITHUB_SHA"
+          if gh api "repos/$GITHUB_REPOSITORY/git/ref/heads/$branch" >/dev/null 2>&1; then
+            echo "Preserving existing review branch. Resolve its changes and delete the branch before retrying." >> "$GITHUB_STEP_SUMMARY"
+            exit 1
+          fi
+          jq -e 'length>0 and all(.[]; .disposition=="pending" and (.commit|test("^[a-f0-9]{40}$")))' proposal/changes.json
+          gh api "repos/$GITHUB_REPOSITORY/git/refs" -f ref="refs/heads/$branch" -f sha="$current"
+          gh api "repos/$GITHUB_REPOSITORY/contents/registry/pending.json" -X PUT -f branch="$branch" -f message="Review upstream file changes" -f content="$(base64 -w0 proposal/changes.json)"
+          jq -r 'group_by(.source)[] | "- \(.[0].source) at \(.[0].commit) changed \(length) tracked paths."' proposal/changes.json > summary.md
+          echo 'Only digests changed. Review each path, test curated changes, update the approved pins and remove registry/pending.json before merging.' >> summary.md
+          gh pr create --head "$branch" --base main --title "Review upstream engineering changes" --body-file summary.md

@@ -1,0 +1,1 @@
+Example for search. First return one real match through the UI and API. Then add empty results, pagination and error recovery. Give each slice an acceptance example, dependencies, owned paths, test command and rollback.

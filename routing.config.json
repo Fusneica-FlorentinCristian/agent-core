@@ -1,0 +1,16 @@
+{
+  "routes": {
+    "maintain-skills": "author a skill|create a skill|prune skills|skill catalog|skill maintenance",
+    "performance": "latency|throughput|performance|slow|optimize|memory leak|cpu",
+    "review": "review|audit|critique",
+    "worktree": "worktree|isolate|concurrent",
+    "finish": "handoff|prepare|finish|pause|merge",
+    "decompose": "PRD|roadmap|decompose|split|tickets",
+    "design": "architecture|redesign|design|migration|specification",
+    "refactor": "refactor|restructure|simplify|rename",
+    "investigate": "diagnose|debug|failure|failing|flaky|crash|regression|why|intermittent",
+    "tdd": "implement|add|feature|support",
+    "verify": "verify|validate|confirm|prove",
+    "engineer": "edit|correct|typo"
+  }
+}

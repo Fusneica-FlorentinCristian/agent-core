@@ -1,0 +1,39 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "name",
+    "description",
+    "metadata"
+  ],
+  "properties": {
+    "name": {
+      "pattern": "^ac-[a-z0-9]+(-[a-z0-9]+)*$",
+      "type": "string",
+      "maxLength": 64
+    },
+    "description": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 240,
+      "pattern": "\\S"
+    },
+    "metadata": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "category",
+        "version"
+      ],
+      "properties": {
+        "category": {
+          "const": "engineering"
+        },
+        "version": {
+          "type": "string",
+          "pattern": "^\\d+\\.\\d+\\.\\d+$"
+        }
+      }
+    }
+  }
+}

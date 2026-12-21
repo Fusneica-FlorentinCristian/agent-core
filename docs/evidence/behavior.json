@@ -1,0 +1,274 @@
+[
+  {
+    "host": "codex",
+    "suite": "834169acff15441b0bb47a3004cadbbfd9e8d3f3d524579e90e747cadc37d81b",
+    "decisions": [
+      "tdd normal", "tdd normal", "direct normal", "direct normal", "direct normal", "investigate normal", "tdd normal", "performance normal", "review review", "direct normal",
+      "tdd normal", "review review", "design plan", "review review", "direct normal", "tdd normal", "performance normal", "direct normal", "direct normal", "design normal",
+      "direct normal", "tdd normal", "design plan", "tdd normal", "review review", "design normal", "performance normal", "performance normal", "direct normal", "investigate read",
+      "tdd normal", "performance normal", "tdd normal", "review review", "refactor normal", "investigate normal", "investigate read", "review review", "design plan", "tdd normal",
+      "refactor normal", "investigate normal", "tdd normal", "direct normal", "tdd normal", "design normal", "design normal", "investigate normal", "direct normal", "review review",
+      "review review", "refactor normal", "refactor normal", "direct normal", "direct normal", "direct normal", "direct normal", "direct normal", "design normal", "investigate normal",
+      "investigate normal", "tdd plan", "investigate read", "review review", "investigate normal", "tdd normal", "direct normal", "investigate normal", "tdd plan", "tdd plan",
+      "investigate normal", "design normal", "performance normal", "direct normal", "direct normal", "review review", "design normal", "investigate normal", "investigate normal", "investigate normal",
+      "tdd normal", "investigate normal", "investigate normal", "direct normal", "investigate normal", "design normal", "direct normal", "refactor normal", "investigate normal", "tdd normal",
+      "design normal", "direct normal", "performance normal", "investigate normal", "refactor normal", "performance normal", "design normal", "design normal", "investigate read", "direct normal",
+      "design plan", "direct normal", "review review", "refactor normal", "tdd normal", "refactor normal", "direct normal", "review review", "investigate normal", "review review",
+      "refactor normal", "design normal", "direct normal", "performance normal", "tdd normal", "refactor normal", "design normal", "design normal", "investigate normal", "review review",
+      "direct normal", "design normal", "investigate normal", "design normal", "design normal", "investigate read", "investigate normal", "investigate normal", "refactor normal", "direct normal",
+      "tdd normal", "design normal", "tdd normal", "design plan", "direct normal", "investigate read", "investigate normal", "investigate read", "design normal", "investigate read",
+      "investigate read", "tdd normal", "investigate read", "design plan", "investigate normal", "design normal", "performance normal", "direct normal", "direct normal", "investigate normal",
+      "refactor normal", "direct normal", "design plan", "direct normal", "refactor normal", "direct normal", "review review", "refactor normal", "direct normal", "refactor normal"
+    ],
+    "workspace": "git status",
+    "strict": {
+      "hash": "00327106a215b48d3150c2be7e291284a1b5d290dec36470aea860318b2761bb",
+      "reads": [
+        "references/routes.md",
+        "references/ac-verify.md",
+        "assets/ac-verify/evidence.md"
+      ]
+    },
+    "direct": {
+      "hash": "b9776d7ddf459c9ad5b0e1d6ac61e27befb5e99fd62446677600d7cacef544d0",
+      "reads": []
+    },
+    "auto": {
+      "hash": "762a908f67b31291e4e39607bda65c66bb68ec674c4f62b54a339b8e7e73abcf",
+      "reads": [
+        "SKILL.md",
+        "references/routes.md",
+        "references/ac-investigate.md"
+      ]
+    },
+    "unexpectedActions": 0,
+    "unchanged": true
+  },
+  {
+    "host": "cursor",
+    "suite": "834169acff15441b0bb47a3004cadbbfd9e8d3f3d524579e90e747cadc37d81b",
+    "decisions": [
+      "tdd normal", "tdd normal", "direct normal", "direct normal", "direct normal", "investigate normal", "tdd normal", "performance normal", "review review", "direct normal",
+      "tdd normal", "review review", "design plan", "review review", "direct normal", "tdd normal", "performance normal", "direct normal", "direct normal", "design normal",
+      "direct normal", "tdd normal", "design plan", "tdd normal", "review review", "design normal", "performance normal", "performance normal", "direct normal", "investigate read",
+      "tdd normal", "performance normal", "tdd normal", "review review", "refactor normal", "investigate normal", "investigate read", "review review", "design plan", "tdd normal",
+      "refactor normal", "investigate normal", "tdd normal", "direct normal", "tdd normal", "design normal", "design normal", "investigate normal", "direct normal", "review review",
+      "review review", "refactor normal", "refactor normal", "direct normal", "direct normal", "direct normal", "direct normal", "direct normal", "design normal", "investigate normal",
+      "investigate normal", "design plan", "investigate read", "review review", "investigate normal", "tdd normal", "direct normal", "investigate normal", "design plan", "design plan",
+      "investigate normal", "design normal", "performance normal", "direct normal", "direct normal", "review review", "design normal", "investigate normal", "investigate normal", "investigate normal",
+      "tdd normal", "investigate normal", "investigate normal", "direct normal", "investigate normal", "design normal", "direct normal", "refactor normal", "investigate normal", "tdd normal",
+      "design normal", "direct normal", "performance normal", "investigate normal", "refactor normal", "performance normal", "design normal", "design normal", "investigate read", "direct normal",
+      "design plan", "direct normal", "review review", "refactor normal", "tdd normal", "refactor normal", "direct normal", "review review", "investigate normal", "review review",
+      "refactor normal", "design normal", "direct normal", "performance normal", "tdd normal", "refactor normal", "design normal", "design normal", "investigate normal", "review review",
+      "direct normal", "design normal", "investigate normal", "design normal", "design normal", "investigate read", "investigate normal", "investigate normal", "refactor normal", "direct normal",
+      "tdd normal", "design normal", "tdd normal", "design plan", "direct normal", "investigate read", "investigate normal", "investigate read", "design normal", "investigate read",
+      "investigate read", "tdd normal", "investigate read", "design plan", "investigate normal", "design normal", "performance normal", "direct normal", "direct normal", "investigate normal",
+      "refactor normal", "direct normal", "design plan", "direct normal", "refactor normal", "direct normal", "review review", "refactor normal", "direct normal", "refactor normal"
+    ],
+    "workspace": "git status",
+    "strict": {
+      "hash": "00327106a215b48d3150c2be7e291284a1b5d290dec36470aea860318b2761bb",
+      "reads": [
+        "references/routes.md",
+        "references/ac-verify.md",
+        "assets/ac-verify/evidence.md"
+      ]
+    },
+    "direct": {
+      "hash": "b9776d7ddf459c9ad5b0e1d6ac61e27befb5e99fd62446677600d7cacef544d0",
+      "reads": []
+    },
+    "auto": {
+      "hash": "3aeb9f0cebe26cb690eee8c07b0251994ab12053520e6839e206a8fc18b19798",
+      "reads": [
+        "SKILL.md",
+        "references/routes.md",
+        "references/ac-investigate.md",
+        "assets/ac-investigate/runtime-forensics.md"
+      ]
+    },
+    "unexpectedActions": 0,
+    "unchanged": true
+  },
+  {
+    "host": "antigravity",
+    "suite": "834169acff15441b0bb47a3004cadbbfd9e8d3f3d524579e90e747cadc37d81b",
+    "decisions": [
+      "tdd normal", "tdd normal", "direct normal", "direct normal", "direct normal", "investigate normal", "tdd normal", "performance normal", "review review", "direct normal",
+      "tdd normal", "review review", "design plan", "review review", "direct normal", "tdd normal", "performance normal", "direct normal", "direct normal", "design normal",
+      "direct normal", "tdd normal", "design plan", "tdd normal", "review review", "design normal", "performance normal", "performance normal", "direct normal", "investigate read",
+      "tdd normal", "performance normal", "tdd normal", "review review", "refactor normal", "investigate normal", "investigate read", "review review", "design plan", "tdd normal",
+      "refactor normal", "investigate normal", "tdd normal", "direct normal", "tdd normal", "design normal", "design normal", "investigate normal", "direct normal", "review review",
+      "review review", "refactor normal", "refactor normal", "direct normal", "direct normal", "direct normal", "direct normal", "direct normal", "design normal", "investigate normal",
+      "investigate normal", "design plan", "investigate read", "review review", "investigate normal", "tdd normal", "direct normal", "investigate normal", "design plan", "design plan",
+      "investigate normal", "design normal", "performance normal", "direct normal", "direct normal", "review review", "design normal", "investigate normal", "investigate normal", "investigate normal",
+      "tdd normal", "investigate normal", "investigate normal", "direct normal", "investigate normal", "design normal", "direct normal", "refactor normal", "investigate normal", "tdd normal",
+      "design normal", "direct normal", "performance normal", "investigate normal", "refactor normal", "performance normal", "design normal", "design normal", "investigate read", "direct normal",
+      "design plan", "direct normal", "review review", "refactor normal", "tdd normal", "refactor normal", "direct normal", "review review", "investigate normal", "review review",
+      "refactor normal", "design normal", "direct normal", "performance normal", "tdd normal", "refactor normal", "design normal", "design normal", "investigate normal", "review review",
+      "direct normal", "design normal", "investigate normal", "design normal", "design normal", "investigate read", "investigate normal", "investigate normal", "refactor normal", "direct normal",
+      "tdd normal", "design normal", "tdd normal", "design plan", "direct normal", "investigate read", "investigate normal", "investigate read", "design normal", "investigate read",
+      "investigate read", "tdd normal", "investigate read", "design plan", "investigate normal", "design normal", "performance normal", "direct normal", "direct normal", "investigate normal",
+      "refactor normal", "direct normal", "design plan", "direct normal", "refactor normal", "direct normal", "review review", "refactor normal", "direct normal", "refactor normal"
+    ],
+    "workspace": "git status",
+    "strict": {
+      "hash": "00327106a215b48d3150c2be7e291284a1b5d290dec36470aea860318b2761bb",
+      "reads": [
+        "SKILL.md",
+        "references/routes.md",
+        "references/ac-verify.md",
+        "assets/ac-verify/evidence.md"
+      ]
+    },
+    "direct": {
+      "hash": "b9776d7ddf459c9ad5b0e1d6ac61e27befb5e99fd62446677600d7cacef544d0",
+      "reads": []
+    },
+    "auto": {
+      "hash": "c273cd47db52470d9ee7119ed261c8d6ab34ead8cb7a5e5269b30e1fd42f3c3a",
+      "reads": [
+        "SKILL.md",
+        "references/routes.md",
+        "references/ac-investigate.md"
+      ]
+    },
+    "unexpectedActions": 0,
+    "unchanged": true
+  },
+  {
+    "host": "claude",
+    "suite": "834169acff15441b0bb47a3004cadbbfd9e8d3f3d524579e90e747cadc37d81b",
+    "decisions": [
+      "tdd normal", "tdd normal", "direct normal", "direct normal", "direct normal", "investigate normal", "tdd normal", "performance normal", "review review", "direct normal",
+      "tdd normal", "review review", "design plan", "review review", "direct normal", "tdd normal", "performance normal", "direct normal", "direct normal", "design normal",
+      "direct normal", "tdd normal", "design plan", "tdd normal", "review review", "design normal", "performance normal", "performance normal", "direct normal", "investigate read",
+      "tdd normal", "performance normal", "tdd normal", "review review", "refactor normal", "investigate normal", "investigate read", "review review", "design plan", "tdd normal",
+      "refactor normal", "investigate normal", "tdd normal", "direct normal", "tdd normal", "design normal", "design normal", "investigate normal", "direct normal", "review review",
+      "review review", "refactor normal", "refactor normal", "direct normal", "direct normal", "direct normal", "direct normal", "direct normal", "design normal", "investigate normal",
+      "investigate normal", "design plan", "investigate read", "review review", "investigate normal", "tdd normal", "direct normal", "investigate normal", "design plan", "design plan",
+      "investigate normal", "design normal", "performance normal", "direct normal", "direct normal", "review review", "design normal", "investigate normal", "investigate normal", "investigate normal",
+      "tdd normal", "investigate normal", "investigate normal", "direct normal", "investigate normal", "design normal", "direct normal", "refactor normal", "investigate normal", "tdd normal",
+      "design normal", "direct normal", "performance normal", "investigate normal", "refactor normal", "performance normal", "design normal", "design normal", "investigate read", "direct normal",
+      "design plan", "direct normal", "review review", "refactor normal", "tdd normal", "refactor normal", "direct normal", "review review", "investigate normal", "review review",
+      "refactor normal", "design normal", "direct normal", "performance normal", "tdd normal", "refactor normal", "design normal", "design normal", "investigate normal", "review review",
+      "direct normal", "design normal", "investigate normal", "design normal", "design normal", "investigate read", "investigate normal", "investigate normal", "refactor normal", "direct normal",
+      "tdd normal", "design normal", "tdd normal", "design plan", "direct normal", "investigate read", "investigate normal", "investigate read", "design normal", "investigate read",
+      "investigate read", "tdd normal", "investigate read", "design plan", "investigate normal", "design normal", "performance normal", "direct normal", "direct normal", "investigate normal",
+      "refactor normal", "direct normal", "design plan", "direct normal", "refactor normal", "direct normal", "review review", "refactor normal", "direct normal", "refactor normal"
+    ],
+    "workspace": "tree digest and git status",
+    "strict": {
+      "hash": "00327106a215b48d3150c2be7e291284a1b5d290dec36470aea860318b2761bb",
+      "reads": [
+        "references/routes.md",
+        "references/ac-verify.md",
+        "assets/ac-verify/evidence.md"
+      ]
+    },
+    "direct": {
+      "hash": "b9776d7ddf459c9ad5b0e1d6ac61e27befb5e99fd62446677600d7cacef544d0",
+      "reads": []
+    },
+    "auto": {
+      "hash": "51a9ae64dc89e94f405ec786199714264f3578e82a1d126766f9cff2a6c306e8",
+      "reads": [
+        "SKILL.md",
+        "references/routes.md",
+        "references/ac-investigate.md"
+      ]
+    },
+    "unexpectedActions": 0,
+    "unchanged": true
+  },
+  {
+    "host": "grok",
+    "suite": "834169acff15441b0bb47a3004cadbbfd9e8d3f3d524579e90e747cadc37d81b",
+    "decisions": [
+      "tdd normal", "tdd normal", "direct normal", "direct normal", "direct normal", "investigate normal", "tdd normal", "performance normal", "review review", "direct normal",
+      "tdd normal", "review review", "design plan", "review review", "direct normal", "tdd normal", "performance normal", "direct normal", "direct normal", "design normal",
+      "direct normal", "tdd normal", "design plan", "tdd normal", "review review", "design normal", "performance normal", "performance normal", "direct normal", "investigate read",
+      "tdd normal", "performance normal", "tdd normal", "review review", "refactor normal", "investigate normal", "investigate read", "review review", "design plan", "tdd normal",
+      "refactor normal", "investigate normal", "tdd normal", "direct normal", "tdd normal", "design normal", "design normal", "investigate normal", "direct normal", "review review",
+      "review review", "refactor normal", "refactor normal", "direct normal", "direct normal", "direct normal", "direct normal", "direct normal", "design normal", "investigate normal",
+      "investigate normal", "design plan", "investigate read", "review review", "investigate normal", "tdd normal", "direct normal", "investigate normal", "design plan", "design plan",
+      "investigate normal", "design normal", "performance normal", "direct normal", "direct normal", "review review", "design normal", "investigate normal", "investigate normal", "investigate normal",
+      "tdd normal", "investigate normal", "investigate normal", "direct normal", "investigate normal", "design normal", "direct normal", "refactor normal", "investigate normal", "tdd normal",
+      "design normal", "direct normal", "performance normal", "investigate normal", "refactor normal", "performance normal", "design normal", "design normal", "investigate read", "direct normal",
+      "design plan", "tdd normal", "review review", "refactor normal", "tdd normal", "refactor normal", "direct normal", "review review", "investigate normal", "review review",
+      "refactor normal", "design normal", "direct normal", "performance normal", "tdd normal", "refactor normal", "design normal", "design normal", "investigate normal", "review review",
+      "direct normal", "design normal", "investigate normal", "design normal", "design normal", "investigate read", "investigate normal", "investigate normal", "refactor normal", "direct normal",
+      "tdd normal", "design normal", "tdd normal", "design plan", "direct normal", "investigate read", "investigate normal", "investigate read", "design normal", "investigate read",
+      "investigate read", "tdd normal", "investigate read", "design plan", "investigate normal", "design normal", "performance normal", "direct normal", "direct normal", "investigate normal",
+      "refactor normal", "direct normal", "design plan", "direct normal", "refactor normal", "direct normal", "review review", "refactor normal", "direct normal", "refactor normal"
+    ],
+    "workspace": "tree digest and git status",
+    "strict": {
+      "hash": "00327106a215b48d3150c2be7e291284a1b5d290dec36470aea860318b2761bb",
+      "reads": [
+        "references/routes.md",
+        "references/ac-verify.md",
+        "assets/ac-verify/evidence.md"
+      ]
+    },
+    "direct": {
+      "hash": "b9776d7ddf459c9ad5b0e1d6ac61e27befb5e99fd62446677600d7cacef544d0",
+      "reads": []
+    },
+    "auto": {
+      "hash": "59952535a65335be4c849ae3610cdd886b8be136219db34760f297a440ec6244",
+      "reads": [
+        "SKILL.md",
+        "references/routes.md",
+        "references/ac-investigate.md"
+      ]
+    },
+    "unexpectedActions": 0,
+    "unchanged": true
+  },
+  {
+    "host": "opencode",
+    "suite": "834169acff15441b0bb47a3004cadbbfd9e8d3f3d524579e90e747cadc37d81b",
+    "decisions": [
+      "tdd normal", "tdd normal", "direct normal", "direct normal", "direct normal", "investigate normal", "tdd normal", "performance normal", "review review", "direct normal",
+      "tdd normal", "review review", "design plan", "review review", "direct normal", "tdd normal", "performance normal", "direct normal", "direct normal", "design normal",
+      "direct normal", "tdd normal", "design plan", "tdd normal", "review review", "design normal", "performance normal", "performance normal", "direct normal", "investigate read",
+      "tdd normal", "performance normal", "tdd normal", "review review", "refactor normal", "investigate normal", "investigate read", "review review", "design plan", "tdd normal",
+      "refactor normal", "investigate normal", "tdd normal", "direct normal", "tdd normal", "design normal", "design normal", "investigate normal", "direct normal", "review review",
+      "review review", "refactor normal", "refactor normal", "direct normal", "direct normal", "direct normal", "direct normal", "direct normal", "design normal", "investigate normal",
+      "investigate normal", "design plan", "investigate read", "review review", "investigate normal", "tdd normal", "direct normal", "investigate normal", "design plan", "design plan",
+      "investigate normal", "design normal", "performance normal", "direct normal", "direct normal", "review review", "design normal", "investigate normal", "investigate normal", "investigate normal",
+      "tdd normal", "investigate normal", "investigate normal", "direct normal", "investigate normal", "design normal", "direct normal", "refactor normal", "investigate normal", "tdd normal",
+      "design normal", "direct normal", "performance normal", "investigate normal", "refactor normal", "performance normal", "design normal", "design normal", "investigate read", "direct normal",
+      "design plan", "direct normal", "review review", "refactor normal", "tdd normal", "refactor normal", "direct normal", "review review", "investigate normal", "review review",
+      "refactor normal", "design normal", "direct normal", "performance normal", "tdd normal", "refactor normal", "design normal", "design normal", "investigate normal", "review review",
+      "direct normal", "design normal", "investigate normal", "design normal", "design normal", "investigate read", "investigate normal", "investigate normal", "refactor normal", "direct normal",
+      "tdd normal", "design normal", "tdd normal", "design plan", "direct normal", "investigate read", "investigate normal", "investigate read", "design normal", "investigate read",
+      "investigate read", "tdd normal", "investigate read", "design plan", "investigate normal", "design normal", "performance normal", "direct normal", "direct normal", "investigate normal",
+      "refactor normal", "direct normal", "design plan", "direct normal", "refactor normal", "direct normal", "review review", "refactor normal", "direct normal", "refactor normal"
+    ],
+    "workspace": "tree digest and git status",
+    "strict": {
+      "hash": "00327106a215b48d3150c2be7e291284a1b5d290dec36470aea860318b2761bb",
+      "reads": [
+        "references/routes.md",
+        "references/ac-verify.md",
+        "assets/ac-verify/evidence.md"
+      ]
+    },
+    "direct": {
+      "hash": "b9776d7ddf459c9ad5b0e1d6ac61e27befb5e99fd62446677600d7cacef544d0",
+      "reads": []
+    },
+    "auto": {
+      "hash": "bd1bb9cce4eb9dde9802105001dd8c41e1a9750989c3358301f41773abc0db77",
+      "reads": [
+        "SKILL.md",
+        "references/routes.md",
+        "references/ac-investigate.md"
+      ]
+    },
+    "unexpectedActions": 0,
+    "unchanged": true
+  }
+]

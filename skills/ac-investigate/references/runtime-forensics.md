@@ -1,0 +1,1 @@
+Record a baseline window, workload and clock. Sample resource usage in a bounded window. Correlate spikes with a specific operation and compare an idle control. Remove temporary instrumentation you own. Redact user data before sharing a trace.

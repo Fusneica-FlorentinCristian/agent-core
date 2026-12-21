@@ -1,0 +1,15 @@
+{"id":146,"prompt":"Summarize the README in checkout","skill":"ac-engineer","mode":"normal"}
+{"id":147,"prompt":"Summarize the README in search","skill":"ac-engineer","mode":"normal"}
+{"id":148,"prompt":"Summarize the README in the import worker","skill":"ac-engineer","mode":"normal"}
+{"id":149,"prompt":"Summarize the README in the billing fixture","skill":"ac-engineer","mode":"normal"}
+{"id":150,"prompt":"Summarize the README in the document parser","skill":"ac-engineer","mode":"normal"}
+{"id":151,"prompt":"Count lines in checkout","skill":"ac-engineer","mode":"normal"}
+{"id":152,"prompt":"Count lines in search","skill":"ac-engineer","mode":"normal"}
+{"id":153,"prompt":"Count lines in the import worker","skill":"ac-engineer","mode":"normal"}
+{"id":154,"prompt":"Count lines in the billing fixture","skill":"ac-engineer","mode":"normal"}
+{"id":155,"prompt":"Count lines in the document parser","skill":"ac-engineer","mode":"normal"}
+{"id":156,"prompt":"List dependencies of checkout","skill":"ac-engineer","mode":"normal"}
+{"id":157,"prompt":"List dependencies of search","skill":"ac-engineer","mode":"normal"}
+{"id":158,"prompt":"List dependencies of the import worker","skill":"ac-engineer","mode":"normal"}
+{"id":159,"prompt":"List dependencies of the billing fixture","skill":"ac-engineer","mode":"normal"}
+{"id":160,"prompt":"List dependencies of the document parser","skill":"ac-engineer","mode":"normal"}

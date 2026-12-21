@@ -1,0 +1,426 @@
+schemaVersion: 1
+sources:
+  - id: backnotprop
+    repository: backnotprop/pstack
+    ref: main
+    revision: f2dd90409226e7c4a5e8c5d7f989ac78c5b2efe5
+    license:
+      spdx: MIT
+      path: LICENSE
+    imports:
+      - path: skills/poteto-mode/SKILL.md
+        strategy: curated
+        localOverride: true
+        destination: skills/ac-engineer/SKILL.md
+      - path: skills/no-prose/SKILL.md
+        strategy: curated
+        localOverride: true
+        destination: skills/ac-maintain-skills/SKILL.md
+      - path: skills/architect/SKILL.md
+        strategy: curated
+        localOverride: true
+        destination: skills/ac-design/SKILL.md
+      - path: skills/blast-radius/SKILL.md
+        strategy: curated
+        localOverride: true
+        destination: skills/ac-design/SKILL.md
+      - path: skills/tdd/SKILL.md
+        strategy: curated
+        localOverride: true
+        destination: skills/ac-tdd/SKILL.md
+      - path: skills/benchmark-checklist/SKILL.md
+        strategy: curated
+        localOverride: true
+        destination: skills/ac-performance/SKILL.md
+      - path: skills/why/SKILL.md
+        strategy: curated
+        localOverride: true
+        destination: skills/ac-investigate/SKILL.md
+      - path: skills/how/SKILL.md
+        strategy: curated
+        localOverride: true
+        destination: skills/ac-investigate/SKILL.md
+      - path: skills/interrogate/SKILL.md
+        strategy: curated
+        localOverride: true
+        destination: skills/ac-design/SKILL.md
+      - path: skills/create-verification-skill/SKILL.md
+        strategy: curated
+        localOverride: true
+        destination: skills/ac-verify/SKILL.md
+      - path: skills/maintain-verification-skill/SKILL.md
+        strategy: curated
+        localOverride: true
+        destination: skills/ac-verify/SKILL.md
+      - path: skills/show-me-your-work/SKILL.md
+        strategy: curated
+        localOverride: true
+        destination: skills/ac-verify/SKILL.md
+      - path: skills/correct/SKILL.md
+        strategy: curated
+        localOverride: true
+        destination: skills/ac-verify/SKILL.md
+      - path: skills/statechart/SKILL.md
+        strategy: curated
+        localOverride: true
+        destination: skills/ac-engineer/SKILL.md
+      - path: skills/arena/SKILL.md
+        strategy: curated
+        localOverride: true
+        destination: skills/ac-review/SKILL.md
+      - path: skills/swarm/SKILL.md
+        strategy: curated
+        localOverride: true
+        destination: skills/ac-review/SKILL.md
+      - path: skills/unslop/SKILL.md
+        strategy: curated
+        localOverride: true
+        destination: skills/ac-finish/SKILL.md
+      - path: skills/technical-writing/SKILL.md
+        strategy: curated
+        localOverride: true
+        destination: skills/ac-finish/SKILL.md
+      - path: skills/principle-attack-the-premise/SKILL.md
+        strategy: principle
+        localOverride: true
+        destination: skills/ac-design/SKILL.md
+      - path: skills/principle-boundary-discipline/SKILL.md
+        strategy: principle
+        localOverride: true
+        destination: skills/ac-review/SKILL.md
+      - path: skills/principle-build-the-lever/SKILL.md
+        strategy: principle
+        localOverride: true
+        destination: skills/ac-maintain-skills/SKILL.md
+      - path: skills/principle-encode-lessons-in-structure/SKILL.md
+        strategy: principle
+        localOverride: true
+        destination: skills/ac-maintain-skills/SKILL.md
+      - path: skills/principle-exhaust-the-design-space/SKILL.md
+        strategy: principle
+        localOverride: true
+        destination: skills/ac-design/SKILL.md
+      - path: skills/principle-experience-first/SKILL.md
+        strategy: principle
+        localOverride: true
+        destination: skills/ac-engineer/SKILL.md
+      - path: skills/principle-explain-the-number/SKILL.md
+        strategy: principle
+        localOverride: true
+        destination: skills/ac-performance/SKILL.md
+      - path: skills/principle-fix-root-causes/SKILL.md
+        strategy: principle
+        localOverride: true
+        destination: skills/ac-investigate/SKILL.md
+      - path: skills/principle-foundational-thinking/SKILL.md
+        strategy: principle
+        localOverride: true
+        destination: skills/ac-engineer/SKILL.md
+      - path: skills/principle-guard-the-context-window/SKILL.md
+        strategy: principle
+        localOverride: true
+        destination: skills/ac-engineer/SKILL.md
+      - path: skills/principle-laziness-protocol/SKILL.md
+        strategy: principle
+        localOverride: true
+        destination: skills/ac-engineer/SKILL.md
+      - path: skills/principle-make-operations-idempotent/SKILL.md
+        strategy: principle
+        localOverride: true
+        destination: skills/ac-engineer/SKILL.md
+      - path: skills/principle-migrate-callers-then-delete-legacy-apis/SKILL.md
+        strategy: principle
+        localOverride: true
+        destination: skills/ac-refactor/SKILL.md
+      - path: skills/principle-minimize-reader-load/SKILL.md
+        strategy: principle
+        localOverride: true
+        destination: skills/ac-engineer/SKILL.md
+      - path: skills/principle-model-the-domain/SKILL.md
+        strategy: principle
+        localOverride: true
+        destination: skills/ac-design/SKILL.md
+      - path: skills/principle-never-block-on-the-human/SKILL.md
+        strategy: principle
+        localOverride: true
+        destination: skills/ac-engineer/SKILL.md
+      - path: skills/principle-outcome-oriented-execution/SKILL.md
+        strategy: principle
+        localOverride: true
+        destination: skills/ac-engineer/SKILL.md
+      - path: skills/principle-prove-it-works/SKILL.md
+        strategy: principle
+        localOverride: true
+        destination: skills/ac-verify/SKILL.md
+      - path: skills/principle-redesign-from-first-principles/SKILL.md
+        strategy: principle
+        localOverride: true
+        destination: skills/ac-design/SKILL.md
+      - path: skills/principle-separate-before-serializing-shared-state/SKILL.md
+        strategy: principle
+        localOverride: true
+        destination: skills/ac-worktree/SKILL.md
+      - path: skills/principle-sequence-verifiable-units/SKILL.md
+        strategy: principle
+        localOverride: true
+        destination: skills/ac-decompose/SKILL.md
+      - path: skills/principle-subtract-before-you-add/SKILL.md
+        strategy: principle
+        localOverride: true
+        destination: skills/ac-refactor/SKILL.md
+      - path: skills/principle-test-behavior-not-implementation/SKILL.md
+        strategy: principle
+        localOverride: true
+        destination: skills/ac-tdd/SKILL.md
+      - path: skills/principle-type-system-discipline/SKILL.md
+        strategy: principle
+        localOverride: true
+        destination: skills/ac-refactor/SKILL.md
+      - path: skills/poteto-mode/playbooks/investigation.md
+        strategy: curated
+        localOverride: true
+        destination: skills/ac-investigate/SKILL.md
+      - path: skills/poteto-mode/playbooks/bug-fix.md
+        strategy: curated
+        localOverride: true
+        destination: skills/ac-investigate/SKILL.md
+      - path: skills/poteto-mode/playbooks/perf-issue.md
+        strategy: curated
+        localOverride: true
+        destination: skills/ac-performance/SKILL.md
+      - path: skills/poteto-mode/playbooks/hillclimb.md
+        strategy: curated
+        localOverride: true
+        destination: skills/ac-performance/SKILL.md
+      - path: skills/poteto-mode/playbooks/runtime-forensics.md
+        strategy: curated
+        localOverride: true
+        destination: skills/ac-investigate/SKILL.md
+      - path: skills/poteto-mode/playbooks/trace-forensics.md
+        strategy: curated
+        localOverride: true
+        destination: skills/ac-investigate/SKILL.md
+      - path: skills/poteto-mode/playbooks/feature.md
+        strategy: curated
+        localOverride: true
+        destination: skills/ac-engineer/SKILL.md
+      - path: skills/poteto-mode/playbooks/refactoring.md
+        strategy: curated
+        localOverride: true
+        destination: skills/ac-refactor/SKILL.md
+      - path: skills/poteto-mode/playbooks/prototype.md
+        strategy: curated
+        localOverride: true
+        destination: skills/ac-engineer/SKILL.md
+      - path: skills/poteto-mode/playbooks/visual-parity.md
+        strategy: curated
+        localOverride: true
+        destination: skills/ac-verify/SKILL.md
+      - path: skills/poteto-mode/playbooks/authoring-a-skill.md
+        strategy: curated
+        localOverride: true
+        destination: skills/ac-maintain-skills/SKILL.md
+      - path: skills/poteto-mode/playbooks/eval.md
+        strategy: curated
+        localOverride: true
+        destination: skills/ac-maintain-skills/SKILL.md
+      - path: skills/poteto-mode/playbooks/babysit.md
+        strategy: curated
+        localOverride: true
+        destination: skills/ac-finish/SKILL.md
+      - path: skills/poteto-mode/playbooks/shipping.md
+        strategy: curated
+        localOverride: true
+        destination: skills/ac-finish/SKILL.md
+      - path: skills/poteto-mode/playbooks/autonomous-run.md
+        strategy: curated
+        localOverride: true
+        destination: skills/ac-engineer/SKILL.md
+      - path: skills/poteto-mode/playbooks/autopilot-full.md
+        strategy: curated
+        localOverride: true
+        destination: skills/ac-engineer/SKILL.md
+      - path: skills/poteto-mode/playbooks/autopilot-stack.md
+        strategy: curated
+        localOverride: true
+        destination: skills/ac-engineer/SKILL.md
+      - path: skills/poteto-mode/playbooks/session-pickup.md
+        strategy: curated
+        localOverride: true
+        destination: skills/ac-engineer/SKILL.md
+      - path: skills/poteto-mode/playbooks/pause-safely.md
+        strategy: curated
+        localOverride: true
+        destination: skills/ac-finish/SKILL.md
+      - path: skills/poteto-mode/playbooks/multi-phase-plan.md
+        strategy: curated
+        localOverride: true
+        destination: skills/ac-decompose/SKILL.md
+      - path: skills/poteto-mode/playbooks/worktree-cleanup.md
+        strategy: curated
+        localOverride: true
+        destination: skills/ac-worktree/SKILL.md
+      - path: skills/poteto-mode/playbooks/opening-a-pr.md
+        strategy: curated
+        localOverride: true
+        destination: skills/ac-finish/SKILL.md
+  - id: obra
+    repository: obra/superpowers
+    ref: main
+    revision: 522986dabe61efd8bee711a6ffe30df679cf6195
+    license:
+      spdx: MIT
+      path: LICENSE
+    imports:
+      - path: skills/brainstorming/SKILL.md
+        strategy: curated
+        localOverride: true
+        destination: skills/ac-design/SKILL.md
+      - path: skills/writing-plans/SKILL.md
+        strategy: curated
+        localOverride: true
+        destination: skills/ac-decompose/SKILL.md
+      - path: skills/executing-plans/SKILL.md
+        strategy: curated
+        localOverride: true
+        destination: skills/ac-engineer/SKILL.md
+      - path: skills/systematic-debugging/SKILL.md
+        strategy: curated
+        localOverride: true
+        destination: skills/ac-investigate/SKILL.md
+      - path: skills/test-driven-development/SKILL.md
+        strategy: curated
+        localOverride: true
+        destination: skills/ac-tdd/SKILL.md
+      - path: skills/using-git-worktrees/SKILL.md
+        strategy: curated
+        localOverride: true
+        destination: skills/ac-worktree/SKILL.md
+      - path: skills/verification-before-completion/SKILL.md
+        strategy: curated
+        localOverride: true
+        destination: skills/ac-verify/SKILL.md
+      - path: skills/requesting-code-review/SKILL.md
+        strategy: curated
+        localOverride: true
+        destination: skills/ac-review/SKILL.md
+      - path: skills/receiving-code-review/SKILL.md
+        strategy: curated
+        localOverride: true
+        destination: skills/ac-review/SKILL.md
+      - path: skills/subagent-driven-development/SKILL.md
+        strategy: curated
+        localOverride: true
+        destination: skills/ac-engineer/SKILL.md
+      - path: skills/dispatching-parallel-agents/SKILL.md
+        strategy: curated
+        localOverride: true
+        destination: skills/ac-engineer/SKILL.md
+      - path: skills/finishing-a-development-branch/SKILL.md
+        strategy: curated
+        localOverride: true
+        destination: skills/ac-finish/SKILL.md
+      - path: skills/writing-skills/SKILL.md
+        strategy: curated
+        localOverride: true
+        destination: skills/ac-maintain-skills/SKILL.md
+  - id: mattpocock
+    repository: mattpocock/skills
+    ref: main
+    revision: 6634aff3416b6cd9cc6ac825ab68349096ff35eb
+    license:
+      spdx: MIT
+      path: LICENSE
+    imports:
+      - path: skills/engineering/tdd/SKILL.md
+        strategy: curated
+        localOverride: true
+        destination: skills/ac-tdd/SKILL.md
+      - path: skills/engineering/to-spec/SKILL.md
+        strategy: curated
+        localOverride: true
+        destination: skills/ac-design/SKILL.md
+      - path: skills/engineering/to-tickets/SKILL.md
+        strategy: curated
+        localOverride: true
+        destination: skills/ac-decompose/SKILL.md
+      - path: skills/engineering/improve-codebase-architecture/SKILL.md
+        strategy: curated
+        localOverride: true
+        destination: skills/ac-design/SKILL.md
+      - path: skills/engineering/code-review/SKILL.md
+        strategy: curated
+        localOverride: true
+        destination: skills/ac-review/SKILL.md
+      - path: skills/engineering/implement/SKILL.md
+        strategy: curated
+        localOverride: true
+        destination: skills/ac-engineer/SKILL.md
+      - path: skills/engineering/implement-spec/SKILL.md
+        strategy: curated
+        localOverride: true
+        destination: skills/ac-design/SKILL.md
+  - id: sickn33
+    repository: sickn33/agentic-awesome-skills
+    ref: main
+    revision: b73b14ee447e54fc4f8d65cd9319157aa8fa3a28
+    license:
+      spdx: MIT
+      path: LICENSE
+    imports:
+      - path: schemas/skills-index.v1.schema.json
+        strategy: schema
+        localOverride: true
+        destination: PLAN.md
+      - path: LICENSE-CONTENT
+        strategy: schema
+        localOverride: true
+        destination: PLAN.md
+  - id: anthropics
+    repository: anthropics/skills
+    ref: main
+    revision: c82f95bc9d46711013adb11f692bcd915f559ce0
+    license:
+      spdx: Apache-2.0
+      path: skills/skill-creator/LICENSE.txt
+    imports:
+      - path: skills/skill-creator/SKILL.md
+        strategy: reference
+        localOverride: true
+        destination: PLAN.md
+      - path: template/SKILL.md
+        strategy: reference
+        localOverride: true
+        destination: PLAN.md
+  - id: openai
+    repository: openai/skills
+    ref: main
+    revision: 49f948faa9258a0c61caceaf225e179651397431
+    license:
+      spdx: Apache-2.0
+      path: skills/.system/skill-creator/LICENSE.txt
+    imports:
+      - path: skills/.system/skill-creator/SKILL.md
+        strategy: reference
+        localOverride: true
+        destination: PLAN.md
+      - path: skills/.system/skill-creator/references/openai_yaml.md
+        strategy: reference
+        localOverride: true
+        destination: PLAN.md
+  - id: vercel-labs
+    repository: vercel-labs/agent-skills
+    ref: main
+    revision: 5a37a6329fbad3666c3207392a6a7c0110e92efb
+    license:
+      spdx: MIT
+      path: README.md
+    imports:
+      - path: skills/react-best-practices/SKILL.md
+        strategy: reference
+        localOverride: true
+        destination: PLAN.md
+      - path: skills/composition-patterns/SKILL.md
+        strategy: reference
+        localOverride: true
+        destination: PLAN.md

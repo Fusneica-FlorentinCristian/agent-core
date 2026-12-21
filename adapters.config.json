@@ -1,0 +1,26 @@
+{
+  "codex": [
+    ".agents",
+    null
+  ],
+  "claude": [
+    ".claude",
+    ".claude-plugin/plugin.json"
+  ],
+  "cursor": [
+    ".cursor",
+    ".cursor-plugin/plugin.json"
+  ],
+  "grok": [
+    ".grok",
+    "plugin.json"
+  ],
+  "opencode": [
+    ".config/opencode",
+    null
+  ],
+  "antigravity": [
+    ".gemini/config",
+    "plugin.json"
+  ]
+}

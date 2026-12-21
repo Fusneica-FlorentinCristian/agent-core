@@ -1,0 +1,146 @@
+[
+  [
+    "1",
+    "`attack-the-premise`",
+    "Merge",
+    "`design` and `investigate` validate assumptions."
+  ],
+  [
+    "2",
+    "`boundary-discipline`",
+    "Keep",
+    "Architectural review and dependency checks."
+  ],
+  [
+    "3",
+    "`build-the-lever`",
+    "Merge",
+    "`maintain-skills` turns repeated work into tooling."
+  ],
+  [
+    "4",
+    "`encode-lessons-in-structure`",
+    "Keep",
+    "Tests, schemas, types, linters and CI gates."
+  ],
+  [
+    "5",
+    "`exhaust-the-design-space`",
+    "Merge",
+    "Compare meaningful alternatives for consequential decisions."
+  ],
+  [
+    "6",
+    "`experience-first`",
+    "Merge",
+    "User-visible acceptance criteria."
+  ],
+  [
+    "7",
+    "`explain-the-number`",
+    "Keep",
+    "Performance evidence and justified thresholds."
+  ],
+  [
+    "8",
+    "`fix-root-causes`",
+    "Keep",
+    "Reproduction and causal verification in `investigate`."
+  ],
+  [
+    "9",
+    "`foundational-thinking`",
+    "Merge",
+    "Architecture and design reasoning."
+  ],
+  [
+    "10",
+    "`guard-the-context-window`",
+    "Keep",
+    "Token limits and progressive disclosure."
+  ],
+  [
+    "11",
+    "`laziness-protocol`",
+    "Merge",
+    "Reuse existing capabilities and avoid unnecessary operations."
+  ],
+  [
+    "12",
+    "`make-operations-idempotent`",
+    "Keep",
+    "Installer, build and sync idempotency tests."
+  ],
+  [
+    "13",
+    "`migrate-callers-then-delete-legacy-apis`",
+    "Keep",
+    "Refactoring and migration acceptance checks."
+  ],
+  [
+    "14",
+    "`minimize-reader-load`",
+    "Keep",
+    "Concise skills, output structure and complexity checks."
+  ],
+  [
+    "15",
+    "`model-the-domain`",
+    "Keep",
+    "Explicit domain boundaries and data invariants."
+  ],
+  [
+    "16",
+    "`never-block-on-the-human`",
+    "Drop unconditional rule",
+    "Continue independent work while respecting approvals and consequential uncertainties."
+  ],
+  [
+    "17",
+    "`outcome-oriented-execution`",
+    "Keep",
+    "Every workflow has a verifiable outcome."
+  ],
+  [
+    "18",
+    "`prove-it-works`",
+    "Keep",
+    "Mandatory evidence before completion claims."
+  ],
+  [
+    "19",
+    "`redesign-from-first-principles`",
+    "Merge",
+    "Optional design mode for fundamental changes."
+  ],
+  [
+    "20",
+    "`separate-before-serializing-shared-state`",
+    "Keep",
+    "Worktree isolation and parallel ownership boundaries."
+  ],
+  [
+    "21",
+    "`sequence-verifiable-units`",
+    "Keep",
+    "Independently testable vertical slices."
+  ],
+  [
+    "22",
+    "`subtract-before-you-add`",
+    "Keep",
+    "Curation gate and refactoring review."
+  ],
+  [
+    "23",
+    "`test-behavior-not-implementation`",
+    "Keep",
+    "TDD and regression test criteria."
+  ],
+  [
+    "24",
+    "`type-system-discipline`",
+    "Keep",
+    "Appropriate static checks and schema validation."
+  ]
+]

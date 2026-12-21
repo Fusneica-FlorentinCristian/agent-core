@@ -1,0 +1,96 @@
+[
+  [
+    "pstack",
+    "`no-comments`",
+    "Drop",
+    "A blanket restriction interferes with useful explanations of invariants and decisions."
+  ],
+  [
+    "pstack",
+    "`setup-pstack`",
+    "Drop",
+    "Replaced by centrally managed model and adapter configuration."
+  ],
+  [
+    "pstack",
+    "`poteto-help`",
+    "Drop",
+    "Generated discovery index covers the responsibility."
+  ],
+  [
+    "pstack",
+    "`automate-me`, `make-bot-ui`, `ketchup`, `ketchup-video`, `bro`",
+    "Drop",
+    "Outside the engineering baseline."
+  ],
+  [
+    "pstack",
+    "Dedicated formal verification authoring skills",
+    "Drop",
+    "Potential specialized extension after demonstrated demand."
+  ],
+  [
+    "pstack",
+    "`typescript-best-practices`",
+    "Drop",
+    "Language-specific conventions belong in optional packs or project policy."
+  ],
+  [
+    "Superpowers",
+    "`using-superpowers`",
+    "Drop",
+    "A second permanent orchestration entry point would duplicate the router."
+  ],
+  [
+    "Superpowers",
+    "`diagnosing-superpowers`",
+    "Drop",
+    "Specific to upstream infrastructure."
+  ],
+  [
+    "Matt Pocock",
+    "Tracker-specific setup and publishing",
+    "Drop",
+    "Project-specific integrations stay outside the core."
+  ],
+  [
+    "Antigravity Awesome Skills",
+    "Complete skill catalog",
+    "Drop",
+    "Excessive breadth, duplication and licensing complexity."
+  ],
+  [
+    "Anthropic",
+    "Document-generation and creative skills",
+    "Drop",
+    "Separate domain-specific capabilities."
+  ],
+  [
+    "OpenAI",
+    "Full curated catalog",
+    "Drop",
+    "Existing harness-specific ecosystem remains available separately."
+  ],
+  [
+    "Vercel",
+    "`web-design-guidelines`",
+    "Drop",
+    "Future frontend pack candidate."
+  ],
+  [
+    "Vercel",
+    "Deployment and platform workflows",
+    "Drop",
+    "Require environment-specific permissions, credentials and policies."
+  ],
+  [
+    "`autonomous-run`",
+    "Drop",
+    "Avoid generic, unrestricted execution authority"
+  ],
+  [
+    "`autopilot-full`",
+    "Drop",
+    "Project-specific permissions and cost controls govern automation"
+  ]
+]

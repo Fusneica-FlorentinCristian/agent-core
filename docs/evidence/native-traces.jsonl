@@ -1,0 +1,6 @@
+{"host":"codex","mode":"plain","input":17410,"cacheRead":0,"output":5,"reads":[],"exact":true,"endsWithExpected":true}
+{"host":"codex","mode":"activate","input":72784,"cacheRead":54097,"output":561,"reads":["references/routes.md","references/ac-verify.md","assets/ac-verify/evidence.md"],"exact":true,"endsWithExpected":true}
+{"host":"cursor","mode":"plain","input":35793,"cacheRead":1152,"output":34,"reads":[],"exact":true,"endsWithExpected":true}
+{"host":"cursor","mode":"activate","input":33311,"cacheRead":118272,"output":549,"reads":["references/routes.md","references/ac-verify.md","assets/ac-verify/evidence.md"],"exact":false,"endsWithExpected":true}
+{"host":"antigravity","mode":"plain","input":26712,"cacheRead":0,"output":34,"reads":[],"exact":true,"endsWithExpected":true}
+{"host":"antigravity","mode":"activate","input":35799,"cacheRead":98159,"output":483,"reads":["SKILL.md","references/routes.md","references/ac-verify.md","assets/ac-verify/evidence.md"],"exact":true,"endsWithExpected":true}

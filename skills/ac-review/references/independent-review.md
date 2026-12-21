@@ -1,0 +1,1 @@
+Give an authorized reviewer the base, head, acceptance cases and bounded risk. Ask for reproducible counterexamples before sharing the author’s conclusions. Resolve findings on a named revision. Recheck changes that invalidate evidence. A self-review cannot satisfy a required independent reviewer.

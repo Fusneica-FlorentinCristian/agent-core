@@ -1,0 +1,48 @@
+{
+  "defaultTier": "standard",
+  "policy": {
+    "allowFastMode": false,
+    "allowPaidFallback": false,
+    "allowAutomaticProviderSwitch": false,
+    "allowUnapprovedDelegation": false
+  },
+  "tiers": {
+    "fast": {
+      "enabled": false,
+      "fallback": "standard"
+    },
+    "standard": {
+      "selection": "inherit"
+    },
+    "deep": {
+      "selection": "inherit",
+      "reasoning": "high"
+    },
+    "review-panel": {
+      "selection": "configured-only",
+      "maxReviewers": 2,
+      "requiresDelegationAuthority": true,
+      "fallback": "single-review-with-disclosure"
+    }
+  },
+  "harnesses": {
+    "codex": {
+      "selection": "inherit"
+    },
+    "claude": {
+      "selection": "inherit"
+    },
+    "cursor": {
+      "selection": "inherit"
+    },
+    "grok": {
+      "selection": "inherit"
+    },
+    "opencode": {
+      "selection": "inherit"
+    },
+    "antigravity": {
+      "selection": "inherit"
+    }
+  }
+}

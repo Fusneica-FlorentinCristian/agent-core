@@ -1,0 +1,59 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "root",
+    "profile",
+    "choice",
+    "digest",
+    "entries"
+  ],
+  "properties": {
+    "root": {
+      "type": "string",
+      "minLength": 1
+    },
+    "profile": {
+      "enum": [
+        "minimal",
+        "explicit",
+        "adaptive"
+      ]
+    },
+    "choice": {
+      "type": "string",
+      "minLength": 1
+    },
+    "digest": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "entries": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "p",
+          "h",
+          "id"
+        ],
+        "properties": {
+          "p": {
+            "type": "string",
+            "minLength": 1
+          },
+          "h": {
+            "type": "string",
+            "minLength": 1
+          },
+          "id": {
+            "type": "string",
+            "pattern": "^ac-[a-z-]+$"
+          }
+        }
+      }
+    }
+  }
+}

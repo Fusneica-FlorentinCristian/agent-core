@@ -1,0 +1,1 @@
+Confirm capture version, sampling rate and clock domain. Find the slow interval first. Compare inclusive and self time, inspect callers and verify the suspected path with a second capture. Sampling gaps constrain causal claims.

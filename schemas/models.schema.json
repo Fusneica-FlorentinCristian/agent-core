@@ -1,0 +1,120 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "defaultTier",
+    "policy",
+    "tiers",
+    "harnesses"
+  ],
+  "properties": {
+    "defaultTier": {
+      "const": "standard"
+    },
+    "policy": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "allowFastMode",
+        "allowPaidFallback",
+        "allowAutomaticProviderSwitch",
+        "allowUnapprovedDelegation"
+      ],
+      "properties": {
+        "allowFastMode": {
+          "const": false
+        },
+        "allowPaidFallback": {
+          "const": false
+        },
+        "allowAutomaticProviderSwitch": {
+          "const": false
+        },
+        "allowUnapprovedDelegation": {
+          "const": false
+        }
+      }
+    },
+    "tiers": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "fast",
+        "standard",
+        "deep",
+        "review-panel"
+      ],
+      "properties": {
+        "fast": {
+          "const": {
+            "enabled": false,
+            "fallback": "standard"
+          }
+        },
+        "standard": {
+          "const": {
+            "selection": "inherit"
+          }
+        },
+        "deep": {
+          "const": {
+            "selection": "inherit",
+            "reasoning": "high"
+          }
+        },
+        "review-panel": {
+          "const": {
+            "selection": "configured-only",
+            "maxReviewers": 2,
+            "requiresDelegationAuthority": true,
+            "fallback": "single-review-with-disclosure"
+          }
+        }
+      }
+    },
+    "harnesses": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "codex",
+        "claude",
+        "cursor",
+        "grok",
+        "opencode",
+        "antigravity"
+      ],
+      "properties": {
+        "codex": {
+          "const": {
+            "selection": "inherit"
+          }
+        },
+        "claude": {
+          "const": {
+            "selection": "inherit"
+          }
+        },
+        "cursor": {
+          "const": {
+            "selection": "inherit"
+          }
+        },
+        "grok": {
+          "const": {
+            "selection": "inherit"
+          }
+        },
+        "opencode": {
+          "const": {
+            "selection": "inherit"
+          }
+        },
+        "antigravity": {
+          "const": {
+            "selection": "inherit"
+          }
+        }
+      }
+    }
+  }
+}

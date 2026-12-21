@@ -1,0 +1,48 @@
+{
+  "name": "agent-core",
+  "version": "1.0.0",
+  "description": "Portable engineering skills with a minimal dispatcher",
+  "scripts": {
+    "test": "node --test",
+    "lint:structure": "node scripts/check-structure.mjs",
+    "build": "node scripts/build-adapters.mjs",
+    "build:index": "node scripts/build-index.mjs",
+    "build:router": "node scripts/build-router.mjs",
+    "lint:budgets": "node scripts/check-budgets.mjs",
+    "lint:overlap": "node scripts/check-overlap.mjs",
+    "lint:licenses": "node scripts/check-licenses.mjs",
+    "lint:sources": "node scripts/check-sources.mjs",
+    "lint:models": "node scripts/check-models.mjs",
+    "lint:links": "node scripts/evaluate-skills.mjs",
+    "check:generated": "node scripts/check-generated.mjs",
+    "eval:routing": "node scripts/evaluate-routing.mjs",
+    "eval:skills": "node scripts/evaluate-skills.mjs",
+    "sync:check": "node scripts/sync-upstream.mjs --check",
+    "doctor": "node scripts/doctor.mjs",
+    "verify": "node scripts/verify.mjs",
+    "package": "node scripts/package.mjs"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Fusneica-FlorentinCristian/agent-core.git"
+  },
+  "license": "MIT",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/Fusneica-FlorentinCristian/agent-core/issues"
+  },
+  "homepage": "https://github.com/Fusneica-FlorentinCristian/agent-core#readme",
+  "dependencies": {
+    "ajv": "8.20.0",
+    "js-tiktoken": "1.0.21",
+    "yaml": "2.9.1"
+  },
+  "devDependencies": {
+    "prettier": "3.10.3",
+    "skills": "1.11.0"
+  },
+  "engines": {
+    "node": ">=24"
+  },
+  "private": true
+}
