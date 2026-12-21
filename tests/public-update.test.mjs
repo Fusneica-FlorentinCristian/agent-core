@@ -87,3 +87,11 @@ test("shared upgrade, no-op, collision and local drift", (t) => {
   fs.appendFileSync(path.join(a, "SKILL.md"), "local");
   assert.throws(() => promote(home, head, null, receipt()), /drift/);
 });
+import { isolatedGit } from "../lib/update-git.mjs";
+test("Git initializes without the user configuration on this platform", (t) => {
+  const tmp = fs.mkdtempSync(path.join(os.tmpdir(), "ac-git-"));
+  t.after(() => fs.rmSync(tmp, { recursive: true, force: true }));
+  const git = isolatedGit(tmp);
+  assert.equal(git("rev-parse", "--is-inside-work-tree").trim(), "true");
+  assert.equal(git("config", "--global", "--list").trim(), "");
+});
