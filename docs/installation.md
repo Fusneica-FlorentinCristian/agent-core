@@ -42,3 +42,9 @@ The updater checks the signed public main commit. A new revision must advance th
 The two managed links share one version. A missing link, conflicting install, local edit, unverified revision, compiler mismatch or network failure stops adoption. Inspect ~/.config/agent-core/public.json for the active revision, fingerprint and prior build. Existing sessions can cache discovery until the next session. Antigravity headless still needs the session directory grant described above.
 
 Disable the schedule before manual maintenance. A failed link swap attempts rollback. A process killed mid-swap can leave a stale lock or mixed links. Inspect the installation manifest and receipt before recovering owned links. Keep the previous cached build for rollback. To reset enrollment archive the receipt outside discovery, restore the matching managed installation and run the verified updater again. Updater code and dependency changes require a separate trusted installation.
+
+## Shared discovery checks
+
+A shared skill can be listed before the host has permission to read its linked references. Resolve the physical directory again at session start after updates. For Claude Code and Antigravity headless runs use --add-dir with that directory when required. For OpenCode allow the specific directory for the session if prompted. Preserve existing permission decisions. No automatic installer grants workspace access.
+
+After building, run node scripts/native-transport.mjs HOST plain --shared and repeat with activate for claude, grok and opencode. The clients must be installed or selected through their binary environment variables. The scripted loopback probe creates an isolated home, links both discovery roots to one minimal build and checks the order of native reads. Claude and OpenCode receive session-scoped access in this probe. It does not exercise hosted inference.
