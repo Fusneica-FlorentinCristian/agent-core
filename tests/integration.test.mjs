@@ -1,7 +1,7 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import { route } from "../lib/routing.mjs";
-import { skills, read } from "../lib/core.mjs";
+import { skills, read, yaml } from "../lib/core.mjs";
 import { sources } from "../lib/provenance.mjs";
 test("explicit dispatch and resource ownership", () => {
   for (let s of skills()) assert.equal(route("$" + s.name).skill, s.name);
@@ -12,4 +12,13 @@ test("explicit scope takes precedence over workflow hint", () => {
   assert.equal(route("Plan only: $ac-tdd").skill, "ac-design");
   assert.equal(route("Review only: $ac-finish").mode, "review");
   assert.equal(route("Do not modify files. $ac-refactor").mode, "read");
+});
+
+test("verification runs on pull requests and the resulting main commit", () => {
+  for (const name of ["ci", "compatibility"]) {
+    const { on } = yaml(read(".github/workflows/" + name + ".yml"));
+    assert(Object.hasOwn(on, "pull_request"));
+    assert(Object.hasOwn(on, "workflow_dispatch"));
+    assert.deepEqual(on.push, { branches: ["main"] });
+  }
 });

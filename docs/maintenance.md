@@ -21,3 +21,11 @@ The publisher sends hashes and paths to a single review branch and stops if the 
 | skills/react-best-practices/SKILL.md | Retain local implementation and advance reference pin |
 
 The initial public qualification replayed this published change from its actual parent. The workflow proposed two paths and the pending gate rejected the unresolved report. No upstream code or instructions were imported.
+
+## Verifying a revision at session start
+
+Resolve main to a signed commit. Locate the merged pull request whose merge commit matches it and compare the PR head tree with the signed tree. Check the GitHub Actions results for that exact head using verify, source-integrity, platform (windows-latest) and platform (macos-latest). See lib/public-update.mjs for the reference checks.
+
+Squash merges have their own SHA. The same jobs also run on main so readers looking up the merged SHA can see results directly. An empty or pending check list is inconclusive. Use the verified PR tree path above or defer adoption until verification succeeds. Never accept a green run from an unrelated revision.
+
+Read skills/ac-engineer/SKILL.md at the verified SHA and compare its Git blob identity against the tree. Record the wake time, revision, verification result and loaded blob in the existing activity trace. Distinguish a verified cache hit from a new read. If verification fails, withhold the update and retry on the next natural session.
