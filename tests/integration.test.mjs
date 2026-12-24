@@ -22,3 +22,16 @@ test("verification runs on pull requests and the resulting main commit", () => {
     assert.deepEqual(on.push, { branches: ["main"] });
   }
 });
+
+test("the protected macOS job requires Darwin and the full verification suite", () => {
+  const job = yaml(read(".github/workflows/compatibility.yml")).jobs.platform;
+  assert.match(job.strategy.matrix.os, /"macos-latest"/);
+  assert.match(job["runs-on"], /macos-26-intel/);
+  assert(!job["continue-on-error"] && !job.if);
+  const mac = job.steps.find((s) => s.if === "matrix.os == 'macos-latest'");
+  assert.match(mac.run, /uname -s.*Darwin/);
+  assert(!mac["continue-on-error"]);
+  for (const command of ["npm ci --ignore-scripts", "npm run verify"]) {
+    assert(job.steps.some((s) => s.run === command && !s.if && !s["continue-on-error"]));
+  }
+});

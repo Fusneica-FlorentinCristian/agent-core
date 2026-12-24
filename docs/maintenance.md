@@ -29,3 +29,5 @@ Resolve main to a signed commit. Locate the merged pull request whose merge comm
 Squash merges have their own SHA. The same jobs also run on main so readers looking up the merged SHA can see results directly. An empty or pending check list is inconclusive. Use the verified PR tree path above or defer adoption until verification succeeds. Never accept a green run from an unrelated revision.
 
 Read skills/ac-engineer/SKILL.md at the verified SHA and compare its Git blob identity against the tree. Record the wake time, revision, verification result and loaded blob in the existing activity trace. Distinguish a verified cache hit from a new read. If verification fails, withhold the update and retry on the next natural session.
+
+The protected platform (macos-latest) check currently runs on the standard macos-26-intel image because of hosted Arm capacity shortages. It verifies Darwin and macOS 26 before running the full suite. Check the logged architecture when assessing native dependencies. An Intel result does not establish Apple Silicon compatibility. Revisit the pinned image on the next macOS generation change.
